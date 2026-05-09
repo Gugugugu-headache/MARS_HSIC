@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Model outputs
+*.pth
+*.png
+
+# Data files (too large for GitHub, copy manually)
+TrainingDataAndLables/*.mat
+uv.lock
